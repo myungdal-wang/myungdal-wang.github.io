@@ -1,0 +1,67 @@
+/* Expandable research abstracts. Native details also works without JavaScript. */
+.features.research-list {
+  align-items: flex-start;
+}
+
+.paper-abstract {
+  margin: 0 0 2em;
+}
+
+.paper-abstract > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65em;
+  min-height: 44px;
+  padding: 0.25em 0.2em;
+  color: #2e604a;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 0.2em;
+}
+
+.paper-abstract > summary::-webkit-details-marker {
+  display: none;
+}
+
+.paper-abstract > summary::before {
+  content: '';
+  display: block;
+  width: 0.45em;
+  height: 0.45em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+.paper-abstract[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.paper-abstract > summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.paper-abstract > summary:focus-visible {
+  outline: 2px solid #2e604a;
+  outline-offset: 4px;
+}
+
+.paper-abstract .abstract-content {
+  margin-top: 0.5em;
+  padding: 1em 1.25em;
+  border-left: 3px solid #2e604a;
+  background: #f5f8f6;
+  color: #3d4449;
+  overflow-wrap: break-word;
+}
+
+.paper-abstract .abstract-content > p:last-child {
+  margin-bottom: 0;
+}
+
+.abstract-pending {
+  font-size: 0.9em;
+  font-style: italic;
+}
